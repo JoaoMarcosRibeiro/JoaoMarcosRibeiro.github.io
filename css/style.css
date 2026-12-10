@@ -1,103 +1,247 @@
+/* Currículo — João Marcos Ribeiro
+   Paleta: azul profundo + azul prefeitura, fundo cinza-azulado claro.
+   Tipo: Space Grotesk (títulos) + Inter (texto). */
+
+:root {
+    --ink: #16283f;
+    --azul: #0056b3;
+    --azul-escuro: #003d82;
+    --azul-claro: #e8f1fb;
+    --bg: #eef1f4;
+    --card: #ffffff;
+    --muted: #5b6b7c;
+    --line: #dfe6ec;
+}
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-	font-family: Arial, sans-serif;
-	background-color: #9e9e9e;
+    font-family: "Inter", Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--ink);
+    margin: 0;
+    line-height: 1.6;
 }
 
 .container {
-	max-width: 800px;
-	margin: 0 auto;
-	padding: 20px;
-	background-color: #ffffff;
-	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 860px;
+    margin: 40px auto;
+    background-color: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(22, 40, 63, 0.12);
+    overflow: hidden;
 }
 
-header {
-	text-align: center;
-	margin-bottom: 30px;
+/* ---------- Cabeçalho ---------- */
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 40px 48px;
+    background: linear-gradient(135deg, var(--azul) 0%, var(--azul-escuro) 100%);
+    color: #ffffff;
 }
 
-img {
-	width: 200px;
-	height: 200px;
-	border-radius: 50%;
-	object-fit: cover;
-	margin-bottom: 20px;
+.foto {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid rgba(255, 255, 255, 0.85);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    flex-shrink: 0;
 }
 
-h1 {
-	font-size: 36px;
-	margin: 0;
+.hero-texto h1 {
+    font-family: "Space Grotesk", "Inter", sans-serif;
+    font-size: 32px;
+    line-height: 1.2;
+    margin: 0 0 6px;
 }
 
-h2 {
-	font-size: 24px;
-	margin: 0;
-	color: #999999;
+.hero-texto h2 {
+    font-size: 17px;
+    font-weight: 500;
+    color: #cfe2f5;
+    margin: 0 0 20px;
 }
 
 .contact-icons {
-	margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
-.contact-icons a {
-	display: inline-block;
-	margin-right: 10px;
-	border-radius: 50%;
-	width: 60px;
-	height: 60px;
-	line-height: 40px;
-	text-align: center;
-	transition: all 0.3s ease-in-out;
+.contato {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.contact-icons a:hover {
-	transform: scale(1.2);
+.contato i {
+    font-size: 18px;
 }
 
-.fa-whatsapp {
-    color: #000000;
-    margin-top: 10px;
-    border-radius: 50%;
-	font-size: 40px;
+.contato:hover {
+    background: rgba(255, 255, 255, 0.28);
+    transform: translateY(-2px);
 }
 
-.fa-linkedin {
-    color: #000000;
-    margin-top: 10px;
-	font-size: 40px;
+.contato:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 2px;
 }
 
-.fa-github {
-    color: #000000;
-    margin-top: 10px;
-	font-size: 40px;
+/* ---------- Conteúdo ---------- */
+
+main {
+    padding: 36px 48px 16px;
 }
 
 section {
-	margin-bottom: 30px;
+    margin-bottom: 36px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--line);
+}
+
+section:last-child {
+    border-bottom: none;
+    margin-bottom: 8px;
 }
 
 h3 {
-	font-size: 20px;
-	margin: 0 0 10px;
+    font-family: "Space Grotesk", "Inter", sans-serif;
+    font-size: 21px;
+    margin: 0 0 16px;
+    padding-left: 14px;
+    border-left: 4px solid var(--azul);
+    line-height: 1.3;
 }
 
-ul {
-	list-style: none;
-	margin: 0;
-	padding: 0;
+.entrada h4 {
+    font-size: 17px;
+    margin: 0 0 2px;
 }
 
-li {
-	margin-bottom: 5px;
+.entrada h5 {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--muted);
+    margin: 0 0 6px;
 }
 
-h4, h5 {
-	margin: 0;
-	color: #333333;
+.periodo {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--azul);
+    background: var(--azul-claro);
+    border-radius: 999px;
+    padding: 3px 12px;
+    margin: 0 0 10px;
 }
 
-p {
-	margin: 0;
-	color: #999999;
+main p {
+    margin: 0;
+    color: #33465c;
+}
+
+.certificacoes {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.certificacoes li {
+    padding: 8px 0 8px 26px;
+    position: relative;
+    border-bottom: 1px dashed var(--line);
+}
+
+.certificacoes li:last-child {
+    border-bottom: none;
+}
+
+.certificacoes li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 17px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--azul);
+}
+
+.entrada ul {
+    margin: 4px 0 0;
+    padding-left: 20px;
+    color: #33465c;
+}
+
+.entrada ul li {
+    margin-bottom: 4px;
+}
+
+/* ---------- Rodapé ---------- */
+
+footer {
+    padding: 0 48px 28px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0;
+}
+
+/* ---------- Responsivo ---------- */
+
+@media (max-width: 640px) {
+    .container {
+        margin: 0;
+        border-radius: 0;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 32px 24px;
+    }
+
+    .hero-texto h1 {
+        font-size: 26px;
+    }
+
+    .contact-icons {
+        justify-content: center;
+    }
+
+    main {
+        padding: 28px 24px 8px;
+    }
+
+    footer {
+        padding: 0 24px 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contato {
+        transition: none;
+    }
 }
