@@ -4,51 +4,64 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Currículo de João Marcos de Almeida Ribeiro, Bacharel em Sistemas de Informação.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="css/style.css">
     <script src="https://kit.fontawesome.com/7aa63e62b3.js" crossorigin="anonymous"></script>
-    <title>Curriculo</title>
+    <title>João Marcos Ribeiro — Currículo</title>
 </head>
 <body>
     <div class="container">
-		<header>
-            <img src="img/foto.jpg" alt="Foto de Perfil">
-			<h1>João Marcos de Almeida Ribeiro</h1>
-			<h2>Bacharel em Sistemas de Informação</h2>
-            <div class="contact-icons">
-				<a href="https://wa.me/75991140443"><i class="fab fa-whatsapp"></i></a>
-				<a href="https://www.linkedin.com/in/jo%C3%A3o-marcos-ribeiro-262495a3/"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/JoaoMarcosRibeiro/"><i class="fab fa-github"></i></a>
-			</div>
-		</header>
-		<main>
-			<section>
-				<h3>Sobre</h3>
-				<p>Em busca de trabalho na área de desenvolvimento de software, por que gosto muito de desenvolver soluções de problemas para ajudar as pessoas a ter mais autonomia nos seus afazeres através da tecnologia no ambiente digital.</p>
-			</section>
-			<section>
+        <header class="hero">
+            <img class="foto" src="img/foto.jpg" alt="Foto de Perfil">
+            <div class="hero-texto">
+                <h1>João Marcos de Almeida Ribeiro</h1>
+                <h2>Bacharel em Sistemas de Informação</h2>
+                <div class="contact-icons">
+                    <a class="contato whatsapp" href="https://wa.me/75991140443"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a>
+                    <a class="contato linkedin" href="https://www.linkedin.com/in/jo%C3%A3o-marcos-ribeiro-262495a3/"><i class="fab fa-linkedin"></i><span>LinkedIn</span></a>
+                    <a class="contato github" href="https://github.com/JoaoMarcosRibeiro/"><i class="fab fa-github"></i><span>GitHub</span></a>
+                </div>
+            </div>
+        </header>
+        <main>
+            <section>
+                <h3>Sobre</h3>
+                <p>Em busca de trabalho na área de desenvolvimento de software, por que gosto muito de desenvolver soluções de problemas para ajudar as pessoas a ter mais autonomia nos seus afazeres através da tecnologia no ambiente digital.</p>
+            </section>
             <section>
                 <h3>Formação Acadêmica</h3>
-                <h4>Bacharelado em Sistemas de Informação</h4>
-                <h5>Unex - Faculdade de Tecnologia e Ciências de Feira de Santana</h5>
-                <p> Janeiro 2015 - Dezembro 2018</p>
+                <article class="entrada">
+                    <h4>Bacharelado em Sistemas de Informação</h4>
+                    <h5>Unex - Faculdade de Tecnologia e Ciências de Feira de Santana</h5>
+                    <p class="periodo">Janeiro 2015 - Dezembro 2018</p>
+                </article>
             </section>
-				<h3>Certificações</h3>
-				<ul>
-					<li>Curso Web Moderno Completo com JavaScript 2022 + Projetos</li>
-					<li>Curso Desenvolvedor Web Completo</li>
-					<li>O curso completo de Banco de Dados e SQL, sem mistérios!</li>
-				</ul>
-			</section>
-			<section>
-				<h3>Experiência Profissional</h3>
-				<h4>Estagiário</h4>
-				<h5>Uefs - Universidade Estadual de Feira de Santana</h5>
-				<p>Junho 2017 - Junho 2018</p>
-				<ul>
-					<li>Colaboração em projeto interno como desenvolvedor de software</li>
-				</ul>
-			</section>			
-		</main>
-	</div>
+            <section>
+                <h3>Certificações</h3>
+                <ul class="certificacoes">
+                    <li>Curso Web Moderno Completo com JavaScript 2022 + Projetos</li>
+                    <li>Curso Desenvolvedor Web Completo</li>
+                    <li>O curso completo de Banco de Dados e SQL, sem mistérios!</li>
+                </ul>
+            </section>
+            <section>
+                <h3>Experiência Profissional</h3>
+                <article class="entrada">
+                    <h4>Estagiário</h4>
+                    <h5>Uefs - Universidade Estadual de Feira de Santana</h5>
+                    <p class="periodo">Junho 2017 - Junho 2018</p>
+                    <ul>
+                        <li>Colaboração em projeto interno como desenvolvedor de software</li>
+                    </ul>
+                </article>
+            </section>
+        </main>
+        <footer>
+            <p>Atualizado em dezembro de 2026</p>
+        </footer>
+    </div>
 </body>
 </html>
